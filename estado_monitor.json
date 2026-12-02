@@ -2,7 +2,7 @@
   "texto_ultimo": "MEDICAMENTOS EM FALTA ALENTUZUMABE 10MGML CLADRIBINA 10MG CANETA PARA INSULINA LISPRO CODEINA 3MGML SOL. ORAL ENTECAVIR 0,5MG ISOTRETINOÍNA 10MG PRAVASTATINA 40MG SILDENAFILA 25MG TAFAMIDIS 61MG TENOFOVIR 300MG UPADACITINIBE 15MG ZIPRASIDONA 40MG",
   "hash_ultimo": "ccd96ca3e085f9acbb2bce82b2b69591",
   "data_ultimo": "2026-11-30T20:04:39.126014-03:00",
-  "execucoes": 1197,
+  "execucoes": 1198,
   "mudancas": 184,
   "ultima_mudanca": "2026-11-30T20:04:39.126046-03:00",
   "historico_status": [
@@ -258,7 +258,7 @@
     }
   ],
   "erros_consecutivos": 0,
-  "ultima_execucao_sucesso": "2026-11-30T20:04:42.381249-03:00",
+  "ultima_execucao_sucesso": "2026-12-02T04:30:15.863242-03:00",
   "medicamentos_em_falta_ultimo": [],
-  "data_atualizacao": "2026-11-30T20:04:42.381388-03:00"
+  "data_atualizacao": "2026-12-02T04:30:15.863372-03:00"
 }
