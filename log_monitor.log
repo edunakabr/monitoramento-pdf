@@ -1,21 +1,3 @@
-2026-11-06 01:57:55,515 |     INFO | Estado carregado com sucesso. Execução #1147
-2026-11-06 01:57:55,515 |     INFO | === SISTEMA DE MONITORAMENTO INICIADO ===
-2026-11-06 01:57:55,515 |     INFO | Biblioteca PDF: PyPDF2
-2026-11-06 01:57:55,515 |     INFO | Python: 3.11.18 (main, Oct 26 2026, 02:48:34) [GCC 13.3.0]
-2026-11-06 01:57:55,516 |     INFO | Arquivo ID: 1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
-2026-11-06 01:57:55,516 |     INFO | Medicamentos monitorados: DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
-2026-11-06 01:57:55,516 |     INFO | Timezone configurado: America/Sao_Paulo
-2026-11-06 01:57:55,526 |     INFO | === EXECUÇÃO #1148 INICIADA ===
-2026-11-06 01:57:55,526 |     INFO | Tentativa 1 de download...
-2026-11-06 01:57:56,918 |  WARNING | Conteúdo pode não ser PDF: application/octet-stream da URL https://drive.google.com/uc?export=download&id=1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
-2026-11-06 01:57:56,954 |     INFO | Download concluído (41879 bytes) da URL https://drive.google.com/uc?export=download&id=1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
-2026-11-06 01:57:57,001 |     INFO | Texto extraído com PyPDF2 (203 caracteres)
-2026-11-06 01:57:57,001 |     INFO | Medicamentos EM FALTA (encontrados no PDF): Nenhum
-2026-11-06 01:57:57,001 |     INFO | Medicamentos DISPONÍVEIS (NÃO encontrados no PDF): DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
-2026-11-06 01:57:57,001 |     INFO | ℹ️  Nenhuma mudança no PDF ou no status dos medicamentos detectada. Nenhum e-mail enviado.
-2026-11-06 01:57:57,001 |     INFO | Execução concluída em 1.48s
-2026-11-06 01:57:57,002 |     INFO | Estado salvo com sucesso
-2026-11-06 01:57:57,003 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
 2026-11-06 17:07:30,920 |     INFO | Estado carregado com sucesso. Execução #1148
 2026-11-06 17:07:30,921 |     INFO | === SISTEMA DE MONITORAMENTO INICIADO ===
 2026-11-06 17:07:30,921 |     INFO | Biblioteca PDF: PyPDF2
@@ -1016,3 +998,21 @@
 2026-12-05 18:35:30,365 |     INFO | Execução concluída em 1.62s
 2026-12-05 18:35:30,365 |     INFO | Estado salvo com sucesso
 2026-12-05 18:35:30,365 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
+2026-12-06 02:56:30,769 |     INFO | Estado carregado com sucesso. Execução #1202
+2026-12-06 02:56:30,769 |     INFO | === SISTEMA DE MONITORAMENTO INICIADO ===
+2026-12-06 02:56:30,769 |     INFO | Biblioteca PDF: PyPDF2
+2026-12-06 02:56:30,769 |     INFO | Python: 3.11.18 (main, Oct 26 2026, 02:48:29) [GCC 15.2.0]
+2026-12-06 02:56:30,769 |     INFO | Arquivo ID: 1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
+2026-12-06 02:56:30,769 |     INFO | Medicamentos monitorados: DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
+2026-12-06 02:56:30,769 |     INFO | Timezone configurado: America/Sao_Paulo
+2026-12-06 02:56:30,775 |     INFO | === EXECUÇÃO #1203 INICIADA ===
+2026-12-06 02:56:30,776 |     INFO | Tentativa 1 de download...
+2026-12-06 02:56:32,299 |  WARNING | Conteúdo pode não ser PDF: application/octet-stream da URL https://drive.google.com/uc?export=download&id=1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
+2026-12-06 02:56:32,336 |     INFO | Download concluído (42457 bytes) da URL https://drive.google.com/uc?export=download&id=1-jPRR_PzFgcFBra5zoqRUfh7KWFoSQcY
+2026-12-06 02:56:32,362 |     INFO | Texto extraído com PyPDF2 (258 caracteres)
+2026-12-06 02:56:32,362 |     INFO | Medicamentos EM FALTA (encontrados no PDF): Nenhum
+2026-12-06 02:56:32,362 |     INFO | Medicamentos DISPONÍVEIS (NÃO encontrados no PDF): DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
+2026-12-06 02:56:32,362 |     INFO | ℹ️  Nenhuma mudança no PDF ou no status dos medicamentos detectada. Nenhum e-mail enviado.
+2026-12-06 02:56:32,362 |     INFO | Execução concluída em 1.59s
+2026-12-06 02:56:32,363 |     INFO | Estado salvo com sucesso
+2026-12-06 02:56:32,363 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
