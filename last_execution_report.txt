@@ -1,19 +1,19 @@
-Execution Report - Mon Dec  7 23:31:48 UTC 2026
+Execution Report - Tue Dec  8 21:42:22 UTC 2026
 ================================
 
 Workflow: Enhanced PDF Medication Monitor
-Run ID: 47945136772
+Run ID: 48168123336
 Trigger: schedule
 
 Current Statistics:
-- Total executions: 1206
-- Total changes: 186
+- Total executions: 1207
+- Total changes: 187
 - Consecutive errors: 0
-- Last change: 2026-12-07T20:31:44.589781-03:00
+- Last change: 2026-12-08T18:42:19.294771-03:00
 
 Recent Log Summary:
-2026-12-07 23:31:47,982 |     INFO | ✅ Notificações enviadas com sucesso para E-mail e Telegram!
-2026-12-07 23:31:47,982 |     INFO | ✅ Mudança no conteúdo do PDF detectada. Enviando e-mail.
-2026-12-07 23:31:47,982 |     INFO | Execução concluída em 4.56s
-2026-12-07 23:31:47,983 |     INFO | Estado salvo com sucesso
-2026-12-07 23:31:47,983 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
+2026-12-08 21:42:22,346 |     INFO | ✅ Notificações enviadas com sucesso para E-mail e Telegram!
+2026-12-08 21:42:22,346 |     INFO | ✅ Mudança no conteúdo do PDF detectada. Enviando e-mail.
+2026-12-08 21:42:22,346 |     INFO | Execução concluída em 4.33s
+2026-12-08 21:42:22,347 |     INFO | Estado salvo com sucesso
+2026-12-08 21:42:22,347 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
