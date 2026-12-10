@@ -1,16 +1,11 @@
 {
-  "texto_ultimo": "MEDICAMENTOS EM FALTA ALENTUZUMABE 10MGML CLADRIBINA 10MG CANETA PARA INSULINA LISPRO CODEINA 3MGML SOL. ORAL ENTECAVIR 0,5MG ISOTRETINOÍNA 10MG LEVETIRACETAM 1000MG PRAVASTATINA 40MG RISANQUIZUMABE 150MGML SILDENAFILA 25MG TAFAMIDIS 61MG TERIFLUNOMIDA 14MG UPADACITINIBE 15MG ZIPRASIDONA 40MG",
-  "hash_ultimo": "e231c9e35eef305ab6a888ca1bd5c201",
-  "data_ultimo": "2026-12-08T18:42:19.294736-03:00",
-  "execucoes": 1208,
-  "mudancas": 187,
-  "ultima_mudanca": "2026-12-08T18:42:19.294771-03:00",
+  "texto_ultimo": "MEDICAMENTOS EM FALTA ALENTUZUMABE 10MGML CLADRIBINA 10MG CANETA PARA INSULINA LISPRO CODEINA 3MGML SOL. ORAL ENTECAVIR 0,5MG INSULINA LISPRO 100UIML ISOTRETINOÍNA 10MG LEVETIRACETAM 1000MG PRAVASTATINA 40MG RISANQUIZUMABE 150MGML SILDENAFILA 25MG SOMATROPINA 4UI TAFAMIDIS 61MG TERIFLUNOMIDA 14MG UPADACITINIBE 15MG ZIPRASIDONA 40MG",
+  "hash_ultimo": "51e4eb61c6be3aa336eea0be1d2b249a",
+  "data_ultimo": "2026-12-09T21:31:44.096605-03:00",
+  "execucoes": 1209,
+  "mudancas": 188,
+  "ultima_mudanca": "2026-12-09T21:31:44.096635-03:00",
   "historico_status": [
-    {
-      "timestamp": "2026-06-02T10:57:50.808553-03:00",
-      "medicamentos_em_falta": [],
-      "total_em_falta": 0
-    },
     {
       "timestamp": "2026-06-05T20:03:59.176650-03:00",
       "medicamentos_em_falta": [],
@@ -255,10 +250,15 @@
       "timestamp": "2026-12-08T18:42:19.294859-03:00",
       "medicamentos_em_falta": [],
       "total_em_falta": 0
+    },
+    {
+      "timestamp": "2026-12-09T21:31:44.096715-03:00",
+      "medicamentos_em_falta": [],
+      "total_em_falta": 0
     }
   ],
   "erros_consecutivos": 0,
-  "ultima_execucao_sucesso": "2026-12-09T03:22:05.248548-03:00",
+  "ultima_execucao_sucesso": "2026-12-09T21:31:46.172127-03:00",
   "medicamentos_em_falta_ultimo": [],
-  "data_atualizacao": "2026-12-09T03:22:05.248662-03:00"
+  "data_atualizacao": "2026-12-09T21:31:46.172259-03:00"
 }
