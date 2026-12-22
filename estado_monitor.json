@@ -2,7 +2,7 @@
   "texto_ultimo": "MEDICAMENTOS EM FALTA ALENTUZUMABE 10MGML CLADRIBINA 10MG CANETA PARA INSULINA LISPRO FUMARATO DE DIMETILA 120MG INSULINA LISPRO 100UIML ISOTRETINOÍNA 10MG LEVETIRACETAM 500MG LEVETIRACETAM 750MG RISANQUIZUMABE 150MGML SILDENAFILA 25MG SOMATROPINA 4UI UPADACITINIBE 15MG ZIPRASIDONA 40MG",
   "hash_ultimo": "7ae6da79f7d6d0a6dcdf5483cd5d43da",
   "data_ultimo": "2026-12-18T21:59:35.634206-03:00",
-  "execucoes": 1226,
+  "execucoes": 1227,
   "mudancas": 193,
   "ultima_mudanca": "2026-12-18T21:59:35.634236-03:00",
   "historico_status": [
@@ -258,7 +258,7 @@
     }
   ],
   "erros_consecutivos": 0,
-  "ultima_execucao_sucesso": "2026-12-21T16:39:07.526783-03:00",
+  "ultima_execucao_sucesso": "2026-12-21T23:59:13.719197-03:00",
   "medicamentos_em_falta_ultimo": [],
-  "data_atualizacao": "2026-12-21T16:39:07.526879-03:00"
+  "data_atualizacao": "2026-12-21T23:59:13.719311-03:00"
 }
