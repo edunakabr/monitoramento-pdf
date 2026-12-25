@@ -1,19 +1,19 @@
-Execution Report - Fri Dec 25 02:06:28 UTC 2026
+Execution Report - Fri Dec 25 17:00:20 UTC 2026
 ================================
 
 Workflow: Enhanced PDF Medication Monitor
-Run ID: 51706653335
+Run ID: 51818403947
 Trigger: schedule
 
 Current Statistics:
-- Total executions: 1233
+- Total executions: 1234
 - Total changes: 194
 - Consecutive errors: 0
 - Last change: 2026-12-23T23:11:02.891857-03:00
 
 Recent Log Summary:
-2026-12-25 02:06:28,709 |     INFO | Medicamentos DISPONÍVEIS (NÃO encontrados no PDF): DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
-2026-12-25 02:06:28,709 |     INFO | ℹ️  Nenhuma mudança no PDF ou no status dos medicamentos detectada. Nenhum e-mail enviado.
-2026-12-25 02:06:28,709 |     INFO | Execução concluída em 0.62s
-2026-12-25 02:06:28,710 |     INFO | Estado salvo com sucesso
-2026-12-25 02:06:28,710 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
+2026-12-25 17:00:19,940 |     INFO | Medicamentos DISPONÍVEIS (NÃO encontrados no PDF): DONEPEZIL 10MG, MEMANTINA 10MG, GALANTAMINA 24MG
+2026-12-25 17:00:19,940 |     INFO | ℹ️  Nenhuma mudança no PDF ou no status dos medicamentos detectada. Nenhum e-mail enviado.
+2026-12-25 17:00:19,940 |     INFO | Execução concluída em 1.22s
+2026-12-25 17:00:19,940 |     INFO | Estado salvo com sucesso
+2026-12-25 17:00:19,940 |     INFO | Arquivo temporário dados_monitoramento/temp.pdf removido.
